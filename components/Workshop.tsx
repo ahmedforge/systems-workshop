@@ -332,10 +332,10 @@ export default function Workshop({
             </div>
             {Object.entries(links).filter(([, url]) => Boolean(url)).map(([k, v]) => (
               <div className="linkrow" key={k}>
-                <b>{k}</b>
+                <b>{k === "resume" ? "Résumé" : k}</b>
                 {v ? (
-                  <a href={k.toLowerCase() === "email" ? "mailto:" + v : v}>
-                    Open ↗
+                  <a download={k === "resume" || undefined} aria-label={k === "resume" ? "Download résumé (PDF)" : "Open " + k} href={k.toLowerCase() === "email" ? "mailto:" + v : v}>
+                    {k === "resume" ? "Download PDF ↓" : "Open ↗"}
                   </a>
                 ) : (
                   <small>// TODO — confirm {k}</small>

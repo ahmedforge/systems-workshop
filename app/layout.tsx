@@ -9,10 +9,10 @@ const display = localFont({
   display: "swap",
 });
 export const metadata: Metadata = {
-  title: "Ahmed Ali / Systems Workshop",
+  title: profile.name + " / Systems Workshop",
   description: profile.description,
   openGraph: {
-    title: "Ahmed Ali / Systems Workshop",
+    title: profile.name + " / Systems Workshop",
     description: profile.description,
     type: "website",
   },

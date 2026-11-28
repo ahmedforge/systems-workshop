@@ -1,6 +1,6 @@
 // Public editorial content only. Keep private source documents outside this repository.
 export const profile = {
-  name: "Ahmed Ali", // Preferred display name supplied in brief; résumé uses Ahmed Ali Hassan.
+  name: "Ahmed Ali Hassan", // Full name confirmed by owner and résumé.
   alias: "Cole", // Brief.
   description:
     "I build Python backends for document retrieval, background jobs, and adaptive learning.", // Résumé projects and corresponding repository READMEs.
@@ -13,7 +13,8 @@ export const links: Record<string, string> = {
   github: profile.github, // Résumé.
   email: "ahmedali.xhassan@gmail.com", // Confirmed by owner; punctuation matches the GitHub profile.
   linkedin: "https://www.linkedin.com/in/ahmed-ali-hassan911/", // Public URL verified on the owner's signed-in LinkedIn profile.
-  resume: "", // TODO: public, redacted résumé URL.
+  resume: "/Ahmed-Ali-Hassan-Resume.pdf", // Public résumé prepared from verified portfolio details.
+  "Film reviews": "https://letterboxd.com/ahmed958/", // Letterboxd username supplied by owner.
   substack: "", // TODO: supply publication URL (platform supplied in brief).
   hashnode: "https://ahmed90.hashnode.dev/", // Public blog listed under Your publications in Ahmed's Hashnode dashboard.
 };

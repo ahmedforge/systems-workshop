@@ -223,7 +223,7 @@ h1 {
   letter-spacing: -0.065em;
   transform: skewX(var(--tilt, 0deg));
   transform-origin: bottom left;
-  white-space: nowrap;
+  white-space: normal;
 }
 h1 em,
 .heading span {
