@@ -126,7 +126,7 @@ export const timeline = [
   {
     date: "Present", // User confirmed this is their current internship.
     title: "Software Engineer Intern", // Title in the supplied offer.
-    detail: "Glexno", // Employer in the supplied offer.
+    detail: "At Glexno, I’m developing the backend for a student management system.",
   },
   {
     date: "Jun – Aug 2026",
