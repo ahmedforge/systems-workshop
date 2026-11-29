@@ -22,6 +22,7 @@ export const links: Record<string, string> = {
 export type Project = {
   name: string;
   summary: string;
+  motivation?: string;
   detail: string;
   stack: string[];
   repo: string;
@@ -33,6 +34,8 @@ export const projects: Project[] = [
     name: "PDF RAG Workspace", // Résumé project title.
     summary:
       "Ask a question across an uploaded PDF and trace the answer back to the page.", // README.
+    motivation:
+      "I read a lot, and sometimes I remember an idea from a book but forget which page it was on. That’s what led me to build PDF RAG Workspace. I can ask a question about a PDF and jump to the page behind the answer.",
     detail:
       "The React workspace streams answers from FastAPI. MiniLM embeds the query, pgvector finds passages within the document, and Groq generates an answer with page citations.", // README.
     stack: ["FastAPI", "pgvector", "Groq", "Azure", "React"], // README.

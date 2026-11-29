@@ -267,6 +267,7 @@ export default function Workshop({
                   <strong>↗</strong>
                 </summary>
                 <div className="detail">
+                  {p.motivation && <p>{p.motivation}</p>}
                   <p>{p.detail}</p>
                   {/pdf/i.test(p.name) && <Diagram />}
                   <div>
@@ -295,6 +296,11 @@ export default function Workshop({
               <div>
                 <h3>Right now</h3>
                 <p>{profile.now}</p>
+                <h3>Outside the workshop</h3>
+                <p>
+                  I love reading. One of my favorite books is <em>Sharp Objects</em> by Gillian Flynn.
+                  When it comes to football, I’m a Chelsea fan.
+                </p>
                 <h3>Field notes</h3>
                 {timeline.map((t) => (
                   <article key={t.title}>
