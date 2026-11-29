@@ -4,7 +4,7 @@ export const profile = {
   alias: "Cole", // Brief.
   description:
     "I build Python backends for document retrieval, background jobs, and adaptive learning.", // Résumé projects and corresponding repository READMEs.
-  education: "BS Computer Science · FAST-NUCES, Peshawar · Expected 2028", // Résumé, Education.
+  education: "BS Computer Science · FAST-NUCES · Expected 2028", // Résumé, Education.
   now: "Exploring how queued work recovers from failure and how retrieval quality changes the answers a model gives.", // Editorial synthesis of DistribuQueue and Study Coach experiments; brief supplies current interests.
   github: "https://github.com/ahmedforge", // Résumé and GitHub API.
 };
@@ -140,13 +140,13 @@ export const timeline = [
     date: "Sep – Dec 2025",
     title: "Volunteer Computer Skills Instructor",
     detail:
-      "Adapted computer lessons to individual learning needs at Special Education Complex, Peshawar.",
+      "Adapted computer lessons to individual learning needs at Special Education Complex.",
   }, // Résumé, Training & Experience.
   {
     date: "2024 – 2028 (expected)",
     title: "BS Computer Science",
     detail:
-      "FAST-NUCES, Peshawar · Data structures, database systems, computer networks, and computer architecture. IEEE student member.",
+      "FAST-NUCES · Data structures, database systems, computer networks, and computer architecture. IEEE student member.",
   }, // Résumé, Education and Activities.
 ];
 
